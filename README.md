@@ -5,3 +5,6 @@ This is a practice repository for learning Git basics.
 - README.md: Project description
 - hello.py: Simple Python script
 # Git Commands Practiced
+## About This Project
+This project demonstrates Git and GitHub integration.
+Created during Git training course.
